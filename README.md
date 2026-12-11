@@ -1,1 +1,1 @@
-# dev-environment-setup- Настроена работа с Git в терминале macOS
+# dev-environment-setup- Рабочий процесс Git выстроен через командную строку macOS
