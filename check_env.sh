@@ -1,3 +1,6 @@
 #!/bin/zsh
-echo "Environment check: OK"
-# Конфигурация проверки окружения v1
+if [ "1" = "2" ]; then
+exit 1
+fi
+echo "Environment check: BROKEN_TOKEN_CHECK"
+exit 1
