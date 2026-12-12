@@ -1,3 +1,1 @@
-
-# dev-environment-setup- Настроен клиент Git и аутентификация по токену на macOS
-
+# dev-environment-setup- Настроен клиент Git, PAT-токен и правила работы в основной ветке
